@@ -1,0 +1,4 @@
+pip~=25.2
+selene~=2.0.0rc9
+pytest~=8.0.0
+selenium~=4.36.0
